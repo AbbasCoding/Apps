@@ -1,0 +1,20 @@
+
+{
+  "update": {
+    "enabled": true,
+    "version": "2.0",
+    "force": true,
+    "title": "آپدیت جدید برنامه رسید",
+    "description": "حتما برنامه رو آپدیت کن تا بتونی استفاده کنی.\nآپدیت جدید الزامی است.\n\nویژگی‌های جدید:\n- اضافه شدن قابلیت جدید\n- رفع مشکلات نسخه قبلی",
+    "buttons": [
+      {
+        "title": "آپدیت از مایکت",
+        "link": "https://myket.ir/app/com.abcd"
+      },
+      {
+        "title": "آپدیت از بازار",
+        "link": "https://cafebazaar.ir/app/com.ab"
+      }
+    ]
+  }
+}
